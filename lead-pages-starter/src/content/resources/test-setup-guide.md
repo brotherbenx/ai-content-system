@@ -2,7 +2,7 @@
 title: "Test Setup Guide"
 headline: "Get Your Testing Environment Running in Under 5 Minutes"
 subtitle: "A step-by-step guide to installing and configuring Vitest, Playwright, and Testing Library — with the folder structure and config files that actually matter."
-pdfUrl: "https://drive.google.com/file/d/REPLACE_WITH_DRIVE_FILE_ID/view"
+pdfUrl: "https://drive.google.com/file/d/1sGy7lojFoyCKTJcr9Z3SFSLDonDjb9tO/view?usp=drivesdk"
 valueProps:
   - "Exact install commands for Vitest, Playwright, and Testing Library"
   - "Copy-paste config files for vitest.config.ts and playwright.config.ts"
