@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rep SOP — Local Website Outreach</title>
+  <meta name="description" content="Step-by-step playbook for sales reps: find local businesses on Google Maps, identify website problems, pitch, qualify budget, and book the call." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">Rep Playbook</span>
+      <span class="brand-sub">Local Website Outreach SOP</span>
+    </div>
+    <div class="progress-wrap" aria-label="Overall progress">
+      <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+      <span id="progress-label" class="progress-label">0 of 5 complete</span>
+      <button id="reset-btn" class="ghost-btn" type="button" title="Reset progress">Reset</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Find a business. Show them a site. Close the deal.</h1>
+      <p class="lede">
+        This is the exact 5-step play. Work it top to bottom. Check off each step as you go —
+        your progress saves automatically. When you get a yes on Step 4, ping the boss.
+      </p>
+      <div class="hero-meta">
+        <span class="pill">Avg time per lead: 5–8 min</span>
+        <span class="pill">Min budget to escalate: <strong>$500</strong></span>
+        <span class="pill">Goal: book Zoom demo today</span>
+      </div>
+    </section>
+
+    <ol class="steps" id="steps">
+
+      <!-- STEP 1 -->
+      <li class="step" data-step="1">
+        <header class="step-head">
+          <div class="step-num">1</div>
+          <div class="step-title">
+            <h2>Hunt on Google Maps</h2>
+            <p>Find businesses with <strong>great reviews</strong> but a <strong>weak or missing website</strong>.</p>
+          </div>
+          <label class="check">
+            <input type="checkbox" class="step-check" data-step-check="1" />
+            <span>Done</span>
+          </label>
+        </header>
+        <div class="step-body">
+          <div class="card">
+            <h3>What to search</h3>
+            <ul class="bullets">
+              <li>Pick a niche + city: e.g. <em>"barber shop in Tampa"</em>, <em>"med spa near me"</em>, <em>"roofing Atlanta"</em>.</li>
+              <li>Filter by <strong>4.5★+ with 30+ reviews</strong>. Active customer base = budget.</li>
+              <li>Open the listing. Look at the "Website" link.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Green-light leads</h3>
+            <ul class="bullets good">
+              <li>No website at all (just a Maps link or Facebook page).</li>
+              <li>Site loads slow, looks like 2012, or breaks on mobile.</li>
+              <li>Linktree / Wix free / GoDaddy default template.</li>
+              <li>Broken links, old hours, no booking, no clear CTA.</li>
+            </ul>
+          </div>
+          <div class="card warn">
+            <h3>Skip these</h3>
+            <ul class="bullets bad">
+              <li>Already have a clean modern site with booking.</li>
+              <li>Big chains or franchises (HQ controls the site).</li>
+              <li>Under 4.0★ or under 10 reviews — usually no budget.</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <!-- STEP 2 -->
+      <li class="step" data-step="2">
+        <header class="step-head">
+          <div class="step-num">2</div>
+          <div class="step-title">
+            <h2>2–3 minute site recon</h2>
+            <p>Click around their site. Find <strong>one specific problem</strong> you can name on the call.</p>
+          </div>
+          <label class="check">
+            <input type="checkbox" class="step-check" data-step-check="2" />
+            <span>Done</span>
+          </label>
+        </header>
+        <div class="step-body">
+          <div class="card">
+            <h3>The 60-second checklist</h3>
+            <ul class="bullets">
+              <li><strong>Mobile test:</strong> open on your phone. Does it look broken?</li>
+              <li><strong>Speed:</strong> does it take more than 3 seconds to load?</li>
+              <li><strong>CTA:</strong> can a customer book / call / order in one tap?</li>
+              <li><strong>Trust:</strong> are reviews, photos, and hours visible?</li>
+              <li><strong>Design:</strong> does it look like the business is actually open?</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Lock in the problem (write it down)</h3>
+            <p class="muted">Pick the single biggest issue. You'll use it as your hook on the call.</p>
+            <textarea
+              class="notes"
+              data-note-key="step2-problem"
+              rows="3"
+              placeholder="e.g. 'Site doesn't have a booking button — they're losing mobile leads.'"></textarea>
+          </div>
+        </div>
+      </li>
+
+      <!-- STEP 3 -->
+      <li class="step" data-step="3">
+        <header class="step-head">
+          <div class="step-num">3</div>
+          <div class="step-title">
+            <h2>Reach out — use Kandice's script</h2>
+            <p>Frame: <em>"We already built the site. Want to see it for 10–15 min today?"</em></p>
+          </div>
+          <label class="check">
+            <input type="checkbox" class="step-check" data-step-check="3" />
+            <span>Done</span>
+          </label>
+        </header>
+        <div class="step-body">
+          <div class="card">
+            <h3>Outreach script</h3>
+            <p class="muted">Paste this in DM, SMS, or as a call opener. The [bracket] must be <strong>specific and personal</strong> to them — pull it straight from your Step 2 notes.</p>
+            <pre class="script" id="script-text">My company creates marketing systems to help businesses convert more leads. I saw your website and noticed [something SPECIFIC/PERSONAL to them]…
+
+If we already made you a new website, are you in a position to get more clients through the website?</pre>
+            <div class="row">
+              <button class="primary-btn" type="button" data-copy="#script-text">Copy script</button>
+              <span class="muted small" id="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Where to send it</h3>
+            <ul class="bullets">
+              <li><strong>DM</strong> on their Instagram or Facebook business page.</li>
+              <li><strong>SMS</strong> the number from Google Maps.</li>
+              <li><strong>Call</strong> and use the same words live — leave a voicemail if no answer.</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <!-- STEP 4 -->
+      <li class="step" data-step="4">
+        <header class="step-head">
+          <div class="step-num">4</div>
+          <div class="step-title">
+            <h2>If they say yes — qualify the budget</h2>
+            <p>Ask the budget question <strong>before</strong> you build anything. <strong>$500 minimum.</strong></p>
+          </div>
+          <label class="check">
+            <input type="checkbox" class="step-check" data-step-check="4" />
+            <span>Done</span>
+          </label>
+        </header>
+        <div class="step-body">
+          <div class="card">
+            <h3>The qualifier (ask exactly this)</h3>
+            <pre class="script" id="qualify-text">Awesome — before I show you what we built, quick question so I'm not wasting your time:
+
+If you love what we put together, what's a budget you're comfortable with for the website?</pre>
+            <button class="primary-btn" type="button" data-copy="#qualify-text">Copy qualifier</button>
+          </div>
+          <div class="card">
+            <h3>Decision tree</h3>
+            <ul class="tree">
+              <li class="ok"><strong>$500+ →</strong> Move to Step 5. Ping the boss with lead details.</li>
+              <li class="warn"><strong>Under $500 →</strong> Politely pass. "Totally fair, I don't think we'd be the right fit at that range." Move on.</li>
+              <li class="warn"><strong>"I don't know" →</strong> Reframe: "Most of our clients land between $500–$2k. Does that sound workable?"</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Capture the lead</h3>
+            <div class="grid-2">
+              <label>Business name<input type="text" data-note-key="step4-business" /></label>
+              <label>Owner name<input type="text" data-note-key="step4-owner" /></label>
+              <label>Phone / handle<input type="text" data-note-key="step4-contact" /></label>
+              <label>Stated budget<input type="text" data-note-key="step4-budget" placeholder="$500+" /></label>
+            </div>
+            <textarea
+              class="notes"
+              data-note-key="step4-notes"
+              rows="3"
+              placeholder="Notes — what they liked, what problem hit hardest, time they're free."></textarea>
+          </div>
+        </div>
+      </li>
+
+      <!-- STEP 5 -->
+      <li class="step" data-step="5">
+        <header class="step-head">
+          <div class="step-num">5</div>
+          <div class="step-title">
+            <h2>Book the Zoom — fastest path wins</h2>
+            <p>Two options. Option 1 is faster. <strong>Speed closes deals.</strong></p>
+          </div>
+          <label class="check">
+            <input type="checkbox" class="step-check" data-step-check="5" />
+            <span>Done</span>
+          </label>
+        </header>
+        <div class="step-body">
+          <div class="card option">
+            <div class="option-tag">Option 1 · Fastest</div>
+            <h3>Message the boss directly</h3>
+            <p>Send the lead details (Step 4) the second they qualify. The faster the handoff, the higher the close rate.</p>
+            <p class="muted small">Include: business name, owner, contact, budget, time they're free, and the problem you identified.</p>
+          </div>
+          <div class="card option">
+            <div class="option-tag alt">Option 2</div>
+            <h3>Have them book on Calendly</h3>
+            <p>Send them this link — they pick a time that works.</p>
+            <a class="primary-btn calendly"
+               href="https://calendly.com/execute22/marketing-at-scale-discovery-call"
+               target="_blank"
+               rel="noopener">Open Calendly link</a>
+            <button class="ghost-btn" type="button" data-copy-text="https://calendly.com/execute22/marketing-at-scale-discovery-call">Copy link</button>
+          </div>
+        </div>
+      </li>
+    </ol>
+
+    <section class="finish" id="finish">
+      <h2>You ran the play.</h2>
+      <p>Reset and run it again. The reps who hit volume win this game.</p>
+      <button id="reset-btn-2" class="primary-btn" type="button">Start a new lead</button>
+    </section>
+
+    <footer class="foot">
+      <p>Internal use only · Progress saves locally to this device · v1</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
